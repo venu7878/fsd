@@ -50,3 +50,13 @@ app.delete("/students/:usn", async (req, res) => {
  }
 });
 app.listen(3000, () => console.log("Server running at http://localhost:3000"));
+
+
+
+{
+ "name": "Rahul S",
+ "usn": "4VV23CS007",
+ "branch": "CSE",
+ "semester": 5
+}
+
